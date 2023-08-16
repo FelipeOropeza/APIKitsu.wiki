@@ -1,9 +1,8 @@
-# Welcome to the CharacterAPI! 
-### by ***Felipe Carvalho and Rogério Rodrigues***
+# Bem Vindo á CharacterAPI! 
+### feito por ***Felipe Carvalho e Rogério Rodrigues***
 ****Link Api externa:**** https://kitsu.io/api/edge
 
-Descrição das funcionalidades:
+Descrição das funcionalidades da API:
+O usuário deve colocar o nome do anime junto com o nome do personagem, assim a API irá trazer algumas informações do personagem como:
+* Nome, Origem, Apelido, Metas, Poder e Função.   
 
-
-Descrição da API: 
-Uma API de Personagens de anime, onde o usuário ira digita o nome do anime sendo possivelmente ou não também digitar o nome do personagem, para que a mesma mostre as característica do personagem.
